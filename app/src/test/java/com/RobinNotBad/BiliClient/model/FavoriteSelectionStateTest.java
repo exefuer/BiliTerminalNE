@@ -9,6 +9,8 @@ import java.util.Collections;
 import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertTrue;
 
+import com.RobinNotBad.BiliClientNE.model.FavoriteSelectionState;
+
 public class FavoriteSelectionStateTest {
     @Test
     public void unchangedExitPreservesInitialSelection() {

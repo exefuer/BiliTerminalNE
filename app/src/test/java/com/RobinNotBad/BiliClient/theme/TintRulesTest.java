@@ -5,6 +5,10 @@ import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertTrue;
 
+import com.RobinNotBad.BiliClientNE.theme.SchemeEngine;
+import com.RobinNotBad.BiliClientNE.theme.ThemePalette;
+import com.RobinNotBad.BiliClientNE.theme.TintRules;
+
 import org.junit.Test;
 
 /**
@@ -434,6 +438,16 @@ public class TintRulesTest {
         assertEquals(light.textTransparent & 0xFFFFFF,
                 TintRules.hintTextColor(0x80FFFFFF, light) & 0xFFFFFF);
         assertTrue(0x80 > dark.textTransparent >>> 24);          // 保住的那档确实比令牌亮
+    }
+
+    @Test
+    public void lightPaletteDetection() {
+        assertTrue(TintRules.isLightPalette(ThemePalette.builtinPink()));
+        assertTrue(TintRules.isLightPalette(ThemePalette.builtinLight()));
+        assertFalse(TintRules.isLightPalette(ThemePalette.builtinDark()));
+        assertFalse(TintRules.isLightPalette(SchemeEngine.generate(0xFF1565C0, true, 35, null)));
+        assertTrue(TintRules.isLightPalette(SchemeEngine.generate(0xFF1565C0, false, 35, null)));
+        assertFalse(TintRules.isLightPalette(null));
     }
 
     @Test

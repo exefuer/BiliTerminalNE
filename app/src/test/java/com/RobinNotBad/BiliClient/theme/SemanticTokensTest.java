@@ -3,6 +3,10 @@ package com.RobinNotBad.BiliClient.theme;
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertNotEquals;
 
+import com.RobinNotBad.BiliClientNE.theme.SchemeEngine;
+import com.RobinNotBad.BiliClientNE.theme.ThemePalette;
+import com.RobinNotBad.BiliClientNE.theme.model.ThemeManifest;
+
 import org.junit.Test;
 
 /**
@@ -113,12 +117,12 @@ public class SemanticTokensTest {
      */
     @Test
     public void manifestOverridesReachTheSemanticTokens() {
-        com.RobinNotBad.BiliClient.theme.model.ThemeManifest m =
-                new com.RobinNotBad.BiliClient.theme.model.ThemeManifest();
-        m.format = com.RobinNotBad.BiliClient.theme.model.ThemeManifest.FORMAT;
+        ThemeManifest m =
+                new ThemeManifest();
+        m.format = ThemeManifest.FORMAT;
         m.id = "test.override";
-        com.RobinNotBad.BiliClient.theme.model.ThemeManifest.Colors c =
-                new com.RobinNotBad.BiliClient.theme.model.ThemeManifest.Colors();
+        ThemeManifest.Colors c =
+                new ThemeManifest.Colors();
         java.util.Map<String, String> over = new java.util.HashMap<>();
         over.put("danger", "#FF123456");
         over.put("selected", "#FF654321");
@@ -136,14 +140,14 @@ public class SemanticTokensTest {
     @Test
     public void parseColorHandlesFormsAndBadValues() {
         assertEquals(Integer.valueOf(0xFFAABBCC),
-                com.RobinNotBad.BiliClient.theme.model.ThemeManifest.parseColor("#abc"));
+                ThemeManifest.parseColor("#abc"));
         assertEquals(Integer.valueOf(0xFF1565C0),
-                com.RobinNotBad.BiliClient.theme.model.ThemeManifest.parseColor("#1565C0"));
+                ThemeManifest.parseColor("#1565C0"));
         assertEquals(Integer.valueOf(0x80FF5722),
-                com.RobinNotBad.BiliClient.theme.model.ThemeManifest.parseColor("#80FF5722"));
-        assertEquals(null, com.RobinNotBad.BiliClient.theme.model.ThemeManifest.parseColor(null));
-        assertEquals(null, com.RobinNotBad.BiliClient.theme.model.ThemeManifest.parseColor(""));
-        assertEquals(null, com.RobinNotBad.BiliClient.theme.model.ThemeManifest.parseColor("zzzzzz"));
+                ThemeManifest.parseColor("#80FF5722"));
+        assertEquals(null, ThemeManifest.parseColor(null));
+        assertEquals(null, ThemeManifest.parseColor(""));
+        assertEquals(null, ThemeManifest.parseColor("zzzzzz"));
     }
 
     /** 同种子两次生成必须一致（派生不能带隐藏状态） */

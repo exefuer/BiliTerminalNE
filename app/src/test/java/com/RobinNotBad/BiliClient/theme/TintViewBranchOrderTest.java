@@ -98,7 +98,7 @@ public class TintViewBranchOrderTest {
     }
 
     private static File sourceFile() {
-        String rel = "src/main/java/com/RobinNotBad/BiliClient/theme/ThemeApplier.java";
+        String rel = "src/main/java/com/RobinNotBad/BiliClientNE/theme/ThemeApplier.java";
         File[] candidates = {new File(rel), new File("app/" + rel), new File("../" + rel)};
         for (File f : candidates) {
             if (f.isFile()) return f;

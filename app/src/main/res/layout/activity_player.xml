@@ -6,7 +6,7 @@
     android:keepScreenOn="true"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".activity.player.PlayerActivity"
+    tools:context="com.RobinNotBad.BiliClientNE.activity.player.PlayerActivity"
     android:id="@+id/root_layout"
     android:clipChildren="false"
     android:clipToPadding="false">
@@ -125,7 +125,7 @@
             android:paddingHorizontal="8dp"
             android:layout_alignParentTop="true">
 
-            <com.RobinNotBad.BiliClient.ui.widget.MarqueeTextView
+            <com.RobinNotBad.BiliClientNE.ui.widget.MarqueeTextView
                 android:id="@+id/text_title"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -151,13 +151,13 @@
                 android:gravity="center"
                 android:orientation="vertical">
 
-                <com.RobinNotBad.BiliClient.ui.widget.BatteryView
+                <com.RobinNotBad.BiliClientNE.ui.widget.BatteryView
                     android:id="@+id/battery"
                     android:layout_width="16dp"
                     android:layout_height="8dp"
                     android:layout_marginTop="2dp" />
 
-                <com.RobinNotBad.BiliClient.ui.widget.TextClock
+                <com.RobinNotBad.BiliClientNE.ui.widget.TextClock
                     android:id="@+id/clock"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
@@ -177,7 +177,7 @@
             android:clipToPadding="false"
             android:orientation="vertical">
 
-            <com.RobinNotBad.BiliClient.ui.widget.HighEnergyProgressBar
+            <com.RobinNotBad.BiliClientNE.ui.widget.HighEnergyProgressBar
                 android:id="@+id/videoprogress"
                 style="@style/Widget.AppCompat.SeekBar"
                 android:layout_width="match_parent"
@@ -587,7 +587,7 @@
                 android:text="选择字幕"
                 android:textSize="14sp" />
 
-            <com.RobinNotBad.BiliClient.ui.widget.RotaryRecyclerView
+            <com.RobinNotBad.BiliClientNE.ui.widget.RotaryRecyclerView
                 android:id="@+id/subtitle_list"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -663,7 +663,7 @@
                 android:text="选择分P"
                 android:textSize="14sp" />
 
-            <com.RobinNotBad.BiliClient.ui.widget.RotaryRecyclerView
+            <com.RobinNotBad.BiliClientNE.ui.widget.RotaryRecyclerView
                 android:id="@+id/page_selector_list"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -694,7 +694,7 @@
                 android:text="选择清晰度"
                 android:textSize="14sp" />
 
-            <com.RobinNotBad.BiliClient.ui.widget.RotaryRecyclerView
+            <com.RobinNotBad.BiliClientNE.ui.widget.RotaryRecyclerView
                 android:id="@+id/quality_selector_list"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -724,7 +724,7 @@
                 android:text="视频分段"
                 android:textSize="14sp" />
 
-            <com.RobinNotBad.BiliClient.ui.widget.RotaryRecyclerView
+            <com.RobinNotBad.BiliClientNE.ui.widget.RotaryRecyclerView
                 android:id="@+id/viewpoint_selector_list"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"

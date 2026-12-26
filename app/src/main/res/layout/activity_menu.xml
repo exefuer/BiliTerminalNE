@@ -4,7 +4,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".activity.MenuActivity">
+    tools:context="com.RobinNotBad.BiliClientNE.activity.MenuActivity">
 
     <RelativeLayout
         android:id="@+id/top"
@@ -29,7 +29,7 @@
             android:textStyle="bold"
             app:drawableStartCompat="@drawable/arrow_up" />
 
-        <com.RobinNotBad.BiliClient.ui.widget.TextClock
+        <com.RobinNotBad.BiliClientNE.ui.widget.TextClock
             android:id="@+id/timeText"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -42,18 +42,20 @@
 
     </RelativeLayout>
 
-    <com.RobinNotBad.BiliClient.ui.widget.RotaryScrollView
+    <com.RobinNotBad.BiliClientNE.ui.widget.RotaryScrollView
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:layout_below="@id/top">
+        android:layout_below="@id/top"
+        android:scrollbars="none">
 
         <LinearLayout
             android:layout_height="wrap_content"
             android:layout_width="match_parent"
             android:id="@+id/menu_layout"
             android:orientation="vertical"
-            android:paddingHorizontal="@dimen/activity_padding_horizontal" />
-    </com.RobinNotBad.BiliClient.ui.widget.RotaryScrollView>
+            android:paddingHorizontal="@dimen/activity_padding_horizontal"
+            android:paddingVertical="2dp" />
+    </com.RobinNotBad.BiliClientNE.ui.widget.RotaryScrollView>
 
 
 </RelativeLayout>

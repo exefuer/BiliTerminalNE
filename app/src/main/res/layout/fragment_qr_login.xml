@@ -5,7 +5,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
-    <com.RobinNotBad.BiliClient.ui.widget.RotaryScrollView
+    <com.RobinNotBad.BiliClientNE.ui.widget.RotaryScrollView
         android:layout_width="match_parent"
         android:layout_height="0dp"
         app:layout_constraintEnd_toEndOf="parent"
@@ -117,6 +117,6 @@
             </com.google.android.material.card.MaterialCardView>
 
         </androidx.constraintlayout.widget.ConstraintLayout>
-    </com.RobinNotBad.BiliClient.ui.widget.RotaryScrollView>
+    </com.RobinNotBad.BiliClientNE.ui.widget.RotaryScrollView>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

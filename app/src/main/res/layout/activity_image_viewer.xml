@@ -5,7 +5,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:theme="@style/Theme.BiliClient"
-    tools:context=".activity.ImageViewerActivity">
+    tools:context="com.RobinNotBad.BiliClientNE.activity.ImageViewerActivity">
 
     <RelativeLayout
         android:id="@+id/top"
@@ -30,7 +30,7 @@
             android:textStyle="bold"
             app:drawableStartCompat="@drawable/arrow_back" />
 
-        <com.RobinNotBad.BiliClient.ui.widget.TextClock
+        <com.RobinNotBad.BiliClientNE.ui.widget.TextClock
             android:id="@+id/timeText"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -43,7 +43,7 @@
 
     </RelativeLayout>
 
-    <com.RobinNotBad.BiliClient.ui.widget.PhotoViewpager
+    <com.RobinNotBad.BiliClientNE.ui.widget.PhotoViewpager
         android:id="@+id/viewPager"
         android:layout_width="match_parent"
         android:layout_height="match_parent"

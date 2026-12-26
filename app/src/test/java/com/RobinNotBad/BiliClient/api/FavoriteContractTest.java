@@ -1,7 +1,8 @@
 package com.RobinNotBad.BiliClient.api;
 
-import com.RobinNotBad.BiliClient.model.FavoriteFolder;
-import com.RobinNotBad.BiliClient.model.VideoCard;
+import com.RobinNotBad.BiliClientNE.api.FavoriteContract;
+import com.RobinNotBad.BiliClientNE.model.FavoriteFolder;
+import com.RobinNotBad.BiliClientNE.model.VideoCard;
 import com.google.gson.Gson;
 
 import org.junit.Test;

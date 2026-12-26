@@ -17,7 +17,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
-    <com.RobinNotBad.BiliClient.ui.widget.MarqueeTextView
+    <com.RobinNotBad.BiliClientNE.ui.widget.MarqueeTextView
         android:id="@+id/replyUsername"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
@@ -31,7 +31,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toTopOf="@id/replyAvatar" />
 
-    <com.RobinNotBad.BiliClient.ui.widget.MarqueeTextView
+    <com.RobinNotBad.BiliClientNE.ui.widget.MarqueeTextView
         android:id="@+id/replyPubDate"
         android:layout_width="0dp"
         android:layout_height="wrap_content"

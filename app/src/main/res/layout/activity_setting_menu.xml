@@ -27,7 +27,7 @@
             android:textStyle="bold"
             app:drawableStartCompat="@drawable/arrow_back" />
 
-        <com.RobinNotBad.BiliClient.ui.widget.TextClock
+        <com.RobinNotBad.BiliClientNE.ui.widget.TextClock
             android:id="@+id/timeText"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -40,7 +40,7 @@
 
     </RelativeLayout>
 
-    <com.RobinNotBad.BiliClient.ui.widget.RotaryScrollView
+    <com.RobinNotBad.BiliClientNE.ui.widget.RotaryScrollView
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:layout_below="@id/top">
@@ -128,6 +128,6 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content" />
         </LinearLayout>
-    </com.RobinNotBad.BiliClient.ui.widget.RotaryScrollView>
+    </com.RobinNotBad.BiliClientNE.ui.widget.RotaryScrollView>
 
 </RelativeLayout>

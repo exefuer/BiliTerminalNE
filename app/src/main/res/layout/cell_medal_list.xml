@@ -27,7 +27,7 @@
 
             android:layout_marginLeft="8dp" />
 
-        <com.RobinNotBad.BiliClient.ui.widget.MarqueeTextView
+        <com.RobinNotBad.BiliClientNE.ui.widget.MarqueeTextView
             android:id="@+id/medalName"
             android:layout_height="wrap_content"
             android:layout_width="wrap_content"
@@ -43,7 +43,7 @@
             android:textStyle="bold"
             android:text="勋章名称" />
 
-        <com.RobinNotBad.BiliClient.ui.widget.MarqueeTextView
+        <com.RobinNotBad.BiliClientNE.ui.widget.MarqueeTextView
             android:id="@+id/targetName"
             android:layout_height="wrap_content"
             android:layout_width="0dp"

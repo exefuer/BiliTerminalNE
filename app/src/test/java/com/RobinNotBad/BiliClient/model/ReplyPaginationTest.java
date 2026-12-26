@@ -5,7 +5,9 @@ import org.junit.Test;
 import java.util.Arrays;
 import java.util.ArrayList;
 
-import com.RobinNotBad.BiliClient.api.ReplyApi;
+import com.RobinNotBad.BiliClientNE.api.ReplyApi;
+import com.RobinNotBad.BiliClientNE.model.Reply;
+import com.RobinNotBad.BiliClientNE.model.ReplyPagination;
 
 import static org.junit.Assert.*;
 

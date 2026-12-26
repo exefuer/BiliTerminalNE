@@ -4,7 +4,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_height="match_parent"
     android:layout_width="match_parent"
-    tools:context=".activity.message.MessageActivity">
+    tools:context="com.RobinNotBad.BiliClientNE.activity.message.MessageActivity">
 
     <RelativeLayout
         android:id="@+id/top"
@@ -27,7 +27,7 @@
             android:textStyle="bold"
             app:drawableStartCompat="@drawable/arrow_down" />
 
-        <com.RobinNotBad.BiliClient.ui.widget.TextClock
+        <com.RobinNotBad.BiliClientNE.ui.widget.TextClock
             android:id="@+id/timeText"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -46,7 +46,7 @@
         android:layout_height="match_parent"
         android:layout_below="@id/top">
 
-        <com.RobinNotBad.BiliClient.ui.widget.RotaryNestedScrollView
+        <com.RobinNotBad.BiliClientNE.ui.widget.RotaryNestedScrollView
             android:id="@+id/scrollView"
             android:layout_width="match_parent"
             android:layout_height="match_parent">
@@ -367,14 +367,14 @@
                         android:text="私信列表" />
                 </LinearLayout>
 
-                <com.RobinNotBad.BiliClient.ui.widget.RotaryRecyclerView
+                <com.RobinNotBad.BiliClientNE.ui.widget.RotaryRecyclerView
                     android:id="@+id/sessions_list"
                     android:layout_width="match_parent"
                     android:layout_height="match_parent" />
 
             </LinearLayout>
 
-        </com.RobinNotBad.BiliClient.ui.widget.RotaryNestedScrollView>
+        </com.RobinNotBad.BiliClientNE.ui.widget.RotaryNestedScrollView>
 
     </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
 

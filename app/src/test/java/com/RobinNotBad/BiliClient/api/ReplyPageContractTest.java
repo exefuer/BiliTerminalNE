@@ -1,6 +1,6 @@
 package com.RobinNotBad.BiliClient.api;
 
-import com.google.gson.JsonObject;
+import com.RobinNotBad.BiliClientNE.api.ReplyPageContract;
 
 import org.junit.Test;
 
