@@ -7,7 +7,7 @@
 </div>
 
 > [!IMPORTANT]
-> 原项目已停更并归档存档。此分支为基于[琴弦](https://github.com/PianoEthan/) 的最新 3.1.3-Qx 版本的三次开发版本。原作者(RobinNotBad)已不再维护此项目，本修改大量使用vibecoding，有问题在也别本项目下提 issue 。
+> [原项目](https://gitee.com/RobinNotBad/BiliClient)已停更并归档存档。此分支为基于[琴弦](https://github.com/PianoEthan/) 的最新 3.1.3-Qx 版本的三次开发版本。原作者(RobinNotBad)已不再维护此项目，本修改大量使用vibecoding，有问题在也别本项目下提 issue 。
 
 # 介绍
 这是一个**极其轻量级**的**B站客户端**，名字来源于原神中的“虚空终端”。使用远古技术 `java` + `xml`开发，最低支持**安卓4.0**。（部分4.0设备无法运行的问题已经解决的说）
